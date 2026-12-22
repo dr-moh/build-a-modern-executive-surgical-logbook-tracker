@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T16:59:02.531Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"TIP Repair\" into textbox \"Add a custom procedure group\" in \"Log a new case\"",
+        "target": {
+          "role": "textbox",
+          "name": "Add a custom procedure group",
+          "placeholder": "e.g. Laparoscopic Splenectomy",
+          "within": "Log a new case"
+        },
+        "value": "TIP Repair"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Add\" in \"Log a new case\"",
+        "target": {
+          "role": "button",
+          "name": "Add",
+          "within": "Log a new case"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap combobox in \"Log a new case\" (1 of 1)",
+        "target": {
+          "role": "combobox",
+          "within": "Log a new case",
+          "position": {
+            "index": 0,
+            "of": 1
+          }
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap option \"TIP Repair\"",
+        "target": {
+          "role": "option",
+          "name": "TIP Repair"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Add case\" in \"Log a new case\"",
+        "target": {
+          "role": "button",
+          "name": "Add case",
+          "within": "Log a new case"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"Test diagnosis\" into textbox \"Diagnosis\" in \"Log a new case\"",
+        "target": {
+          "role": "textbox",
+          "name": "Diagnosis",
+          "placeholder": "e.g. Acute appendicitis",
+          "within": "Log a new case"
+        },
+        "value": "Test diagnosis"
+      },
+      {
+        "name": "type",
+        "summary": "type \"TIP Repair\" into textbox \"Procedure\" in \"Log a new case\"",
+        "target": {
+          "role": "textbox",
+          "name": "Procedure",
+          "placeholder": "e.g. Laparoscopic appendicectomy",
+          "within": "Log a new case"
+        },
+        "value": "TIP Repair"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Add case\" in \"Log a new case\"",
+        "target": {
+          "role": "button",
+          "name": "Add case",
+          "within": "Log a new case"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "custom-procedure-group.e2e.ts::custom-procedure-group",
+      "targetId": "web",
+      "instructionDigest": "3fe39e8f3e1bbb09a18c416b3ca8161c9cb03bc09115dc0ac129af8973a36970",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Created custom procedure group \"TIP Repair\" via \"Add a custom procedure group\" (it appears under \"Your custom groups\" and in the Procedure group combobox), selected it, filled required Diagnosis/Procedure, and saved the case. Logbook now shows 1 case: 001, 01/12/2026, M, \"Test diagnosis\", \"TIP Repa…",
+    "startPath": "/logbook",
+    "endPath": "/logbook",
+    "endAnchors": [
+      {
+        "role": "image",
+        "name": "Surgical Insights Hub crest"
+      },
+      {
+        "text": "Surgical Insights Hub"
+      },
+      {
+        "text": "Dissect. Learn. Dominate."
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Case Logbook"
+      },
+      {
+        "text": "Consolidation Sheets"
+      },
+      {
+        "text": "Attachments & Courses"
+      },
+      {
+        "role": "link",
+        "name": "Print Hospital Logbook"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Log a new case"
+      },
+      {
+        "text": "Record the operative details for the selected rotation and month."
+      },
+      {
+        "text": "Date"
+      },
+      {
+        "text": "MRN"
+      },
+      {
+        "role": "textbox",
+        "name": "MRN",
+        "placeholder": "e.g. 1029384"
+      },
+      {
+        "text": "Age"
+      },
+      {
+        "role": "textbox",
+        "name": "Age",
+        "placeholder": "e.g. 34y 6m 12d"
+      },
+      {
+        "text": "Sex"
+      }
+    ],
+    "endWaitMs": 11354,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

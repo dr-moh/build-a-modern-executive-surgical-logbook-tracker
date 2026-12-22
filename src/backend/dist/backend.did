@@ -1,0 +1,363 @@
+type Value = 
+ variant {
+   "bool": bool;
+   float: float64;
+   "int": int;
+   "nat": nat;
+   "null";
+   "text": text;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type TransformationOutput = 
+ record {
+   body: blob;
+   headers: vec HttpHeader;
+   status: nat;
+ };
+type TransformationInput = 
+ record {
+   context: blob;
+   response: HttpRequestResult;
+ };
+type TrainingAttachmentInput = 
+ record {
+   consultantName: text;
+   consultantSignature: text;
+   finishMonth: text;
+   hospital: text;
+   institutionId: InstitutionId;
+   speciality: text;
+   startMonth: text;
+ };
+type TrainingAttachment = 
+ record {
+   consultantName: text;
+   consultantSignature: text;
+   finishMonth: text;
+   hospital: text;
+   id: AttachmentId;
+   institutionId: InstitutionId;
+   owner: principal;
+   speciality: text;
+   startMonth: text;
+ };
+type Timestamp = int;
+type StripeSessionStatus = 
+ variant {
+   completed: record {
+                response: text;
+                userPrincipal: opt text;
+              };
+   failed: record {error: text;};
+ };
+type StripeConfiguration = 
+ record {
+   allowedCountries: vec text;
+   secretKey: text;
+ };
+type ShoppingItem = 
+ record {
+   currency: text;
+   priceInCents: nat;
+   productDescription: text;
+   productName: text;
+   quantity: nat;
+ };
+type Sex = 
+ variant {
+   F;
+   M;
+ };
+type RotationHospital = 
+ record {
+   id: nat;
+   name: text;
+   speciality: text;
+ };
+type Result__1 = 
+ variant {
+   err: Error;
+   ok;
+ };
+type Result = 
+ record {
+   hasMore: bool;
+   rows: vec vec Cell;
+ };
+type ResidentProfile = 
+ record {
+   academicYear: text;
+   bilingualHeader: bool;
+   owner: principal;
+   pgyLevel: text;
+   primaryHospital: text;
+   residentIdNo: text;
+   residentName: text;
+   rotations: vec RotationHospital;
+   universityName: text;
+   updatedAt: Timestamp;
+ };
+type ProcedureGroupInput = 
+ record {
+   institutionId: InstitutionId;
+   name: text;
+   order: nat;
+ };
+type ProcedureGroupId = nat;
+type ProcedureGroup = 
+ record {
+   id: ProcedureGroupId;
+   institutionId: InstitutionId;
+   name: text;
+   order: nat;
+   owner: principal;
+ };
+type PageSize = 
+ variant {
+   A4;
+   Letter;
+ };
+type InstitutionProfileInput = 
+ record {
+   academicYear: text;
+   country: text;
+   dateFormat: DateFormat;
+   pageSize: PageSize;
+   pgyLevel: text;
+   primaryHospital: text;
+   residentIdNo: text;
+   residentName: text;
+   roleLegend: text;
+   rotations: vec RotationHospital;
+   secondaryHeader: text;
+   specialty: text;
+   universityName: text;
+ };
+type InstitutionProfile = 
+ record {
+   academicYear: text;
+   country: text;
+   dateFormat: DateFormat;
+   id: InstitutionId;
+   pageSize: PageSize;
+   pgyLevel: text;
+   primaryHospital: text;
+   residentIdNo: text;
+   residentName: text;
+   roleLegend: text;
+   rotations: vec RotationHospital;
+   secondaryHeader: text;
+   specialty: text;
+   universityName: text;
+   updatedAt: Timestamp;
+ };
+type InstitutionId = nat;
+type InstitutionError = 
+ variant {
+   invalidInput: text;
+   notFound: InstitutionId;
+   proRequired;
+ };
+type HttpRequestResult = 
+ record {
+   body: blob;
+   headers: vec HttpHeader;
+   status: nat;
+ };
+type HttpHeader = 
+ record {
+   name: text;
+   value: text;
+ };
+type Error = 
+ variant {
+   AmbiguousAttribute: record {
+                         field: text;
+                         sources: vec text;
+                       };
+   FrontendOriginMismatch: record {
+                             expected: vec text;
+                             got: text;
+                           };
+   FrontendOriginsNotConfigured;
+   MalformedCandid;
+   MissingField: text;
+   MixedSsoSources: record {
+                      otherKeys: vec text;
+                      ssoKeys: vec text;
+                    };
+   NoAttributes;
+   Stale: record {ageNs: nat;};
+   UnknownNonce;
+   UntrustedSsoSource: record {domain: text;};
+ };
+type DateFormat = 
+ variant {
+   DMY;
+   MDY;
+ };
+type CustomColumnInput = 
+ record {
+   header: text;
+   institutionId: InstitutionId;
+   order: nat;
+   visible: bool;
+ };
+type CustomColumn = 
+ record {
+   header: text;
+   id: ColumnId;
+   institutionId: InstitutionId;
+   order: nat;
+   owner: principal;
+   visible: bool;
+ };
+type ColumnId = nat;
+type Cell = 
+ record {
+   name: text;
+   value: Value;
+ };
+type CaseRecord = 
+ record {
+   age: text;
+   createdAt: Timestamp;
+   customValues: vec record {
+                       ColumnId;
+                       text;
+                     };
+   date: text;
+   diagnosis: text;
+   emergency: bool;
+   id: CaseId;
+   institutionId: InstitutionId;
+   involvement: nat;
+   monthKey: text;
+   mrn: text;
+   outcome: text;
+   owner: principal;
+   pearls: text;
+   procedure: text;
+   procedureGroup: text;
+   rotationId: nat;
+   seqNo: nat;
+   sex: Sex;
+   signature: text;
+   updatedAt: Timestamp;
+ };
+type CaseInput = 
+ record {
+   age: text;
+   customValues: vec record {
+                       ColumnId;
+                       text;
+                     };
+   date: text;
+   diagnosis: text;
+   emergency: bool;
+   involvement: nat;
+   monthKey: text;
+   mrn: text;
+   outcome: text;
+   pearls: text;
+   procedure: text;
+   procedureGroup: text;
+   rotationId: nat;
+   seqNo: nat;
+   sex: Sex;
+   signature: text;
+ };
+type CaseId = nat;
+type AttachmentId = nat;
+type ActivityId = nat;
+type AcademicActivityInput = 
+ record {
+   course: text;
+   courseDirector: text;
+   date: text;
+   institutionId: InstitutionId;
+   place: text;
+ };
+type AcademicActivity = 
+ record {
+   course: text;
+   courseDirector: text;
+   date: text;
+   id: ActivityId;
+   institutionId: InstitutionId;
+   owner: principal;
+   place: text;
+ };
+service : {
+  _initialize_access_control: () -> ();
+  _internet_identity_sign_in_finish: () -> (Result__1);
+  _internet_identity_sign_in_start: () -> (blob);
+  addAcademicActivity: (input: AcademicActivityInput) -> (AcademicActivity);
+  addCase: (input: CaseInput) -> (CaseRecord);
+  addCasesBatch: (rotationId: nat, inputs: vec CaseInput) -> (vec CaseRecord);
+  addCustomColumn: (input: CustomColumnInput) -> (CustomColumn);
+  addProcedureGroup: (input: ProcedureGroupInput) -> (ProcedureGroup);
+  addTrainingAttachment: (input: TrainingAttachmentInput) ->
+   (TrainingAttachment);
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  confirmProCheckout: (sessionId: text) -> (variant {
+                                              err: text;
+                                              ok: bool;
+                                            });
+  createCheckoutSession: (items: vec ShoppingItem, successUrl: text,
+   cancelUrl: text) -> (text);
+  createInstitutionProfile: (input: InstitutionProfileInput) ->
+   (variant {
+      err: InstitutionError;
+      ok: InstitutionProfile;
+    });
+  createProCheckoutSession: (successUrl: text, cancelUrl: text) -> (text);
+  deleteAcademicActivity: (id: ActivityId) -> (bool);
+  deleteCase: (id: CaseId) -> (bool);
+  deleteCustomColumn: (id: ColumnId) -> (bool);
+  deleteProcedureGroup: (id: ProcedureGroupId) -> (bool);
+  deleteTrainingAttachment: (id: AttachmentId) -> (bool);
+  execute: (qJson: text) -> (Result) query;
+  getActiveInstitutionProfile: () -> (opt InstitutionProfile) query;
+  getApiDoc: () -> (text) query;
+  getCallerProfile: () -> (opt ResidentProfile) query;
+  getCallerUserRole: () -> (UserRole) query;
+  getStripeSessionStatus: (sessionId: text) -> (StripeSessionStatus);
+  isCallerAdmin: () -> (bool) query;
+  isCallerPro: () -> (bool) query;
+  isStripeConfigured: () -> (bool) query;
+  listAcademicActivities: () -> (vec AcademicActivity) query;
+  listCases: () -> (vec CaseRecord) query;
+  listCustomColumns: () -> (vec CustomColumn) query;
+  listInstitutionProfiles: () -> (vec InstitutionProfile) query;
+  listProcedureGroups: () -> (vec ProcedureGroup) query;
+  listTrainingAttachments: () -> (vec TrainingAttachment) query;
+  markCallerPro: () -> ();
+  saveCallerProfile: (profile: ResidentProfile) -> ();
+  schema: () -> (text) query;
+  setActiveInstitutionProfile: (id: InstitutionId) ->
+   (variant {
+      err: InstitutionError;
+      ok: InstitutionProfile;
+    });
+  setStripeConfiguration: (config: StripeConfiguration) -> ();
+  transform: (input: TransformationInput) -> (TransformationOutput) query;
+  updateAcademicActivity: (id: ActivityId, input: AcademicActivityInput) ->
+   (opt AcademicActivity);
+  updateCase: (id: CaseId, input: CaseInput) -> (opt CaseRecord);
+  updateCustomColumn: (id: ColumnId, input: CustomColumnInput) ->
+   (opt CustomColumn);
+  updateInstitutionProfile: (id: InstitutionId, input:
+   InstitutionProfileInput) ->
+   (variant {
+      err: InstitutionError;
+      ok: InstitutionProfile;
+    });
+  updateTrainingAttachment: (id: AttachmentId, input:
+   TrainingAttachmentInput) -> (opt TrainingAttachment);
+}

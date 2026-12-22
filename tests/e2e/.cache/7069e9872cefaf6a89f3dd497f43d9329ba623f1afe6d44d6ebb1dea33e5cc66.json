@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T17:57:13.440Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Sign in with Internet Identity\" in \"Dissect. Learn. Dominate.\"",
+        "target": {
+          "role": "button",
+          "name": "Sign in with Internet Identity",
+          "within": "Dissect. Learn. Dominate."
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "onboard-and-log-case.e2e.ts::onboard-and-log-case",
+      "targetId": "web",
+      "instructionDigest": "851ac3be8a7df889b339f9a2075aa34ed156e6c251692219d921fba6f8537589",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Signed in with Internet Identity; the app now shows the \"Set up your logbook\" first-login dialog with institution fields and an \"Enter my logbook\" button. No fields were filled.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "First login"
+      },
+      {
+        "role": "heading",
+        "name": "Set up your logbook"
+      },
+      {
+        "text": "Create your first institution profile. Every field stays editable later in Profile & Institution Settings."
+      },
+      {
+        "role": "heading",
+        "name": "Institutional preset"
+      },
+      {
+        "text": "Load a starting template, then adjust any field below."
+      },
+      {
+        "text": "Load institutional preset"
+      },
+      {
+        "text": "Blank / Custom"
+      },
+      {
+        "text": "Any institution"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Surgical Insights Hub"
+      },
+      {
+        "text": "Operative Logbook"
+      },
+      {
+        "text": "Dissect. Learn. Dominate."
+      },
+      {
+        "role": "heading",
+        "name": "The Surgical Command Center"
+      },
+      {
+        "text": "A private operative logbook for surgical trainees — log every case, consolidate your rotations, and print a hospital logbook for any institution."
+      },
+      {
+        "role": "button",
+        "name": "Sign in with Internet Identity"
+      },
+      {
+        "role": "listitem",
+        "name": "Private, per-resident operative logbooks"
+      },
+      {
+        "role": "listitem",
+        "name": "Auto-computed consolidation sheets & print output"
+      }
+    ],
+    "endWaitMs": 19760,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

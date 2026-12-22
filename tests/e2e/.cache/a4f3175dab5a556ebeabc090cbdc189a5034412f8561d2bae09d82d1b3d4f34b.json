@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T16:43:31.333Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Dr. Test Resident\" into textbox \"Resident name\" in \"Welcome to your logbook\"",
+        "target": {
+          "role": "textbox",
+          "name": "Resident name",
+          "placeholder": "Dr. Abebe Bekele",
+          "within": "Welcome to your logbook"
+        },
+        "value": "Dr. Test Resident"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Enter my logbook\" in \"Welcome to your logbook\"",
+        "target": {
+          "role": "button",
+          "name": "Enter my logbook",
+          "within": "Welcome to your logbook"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "custom-procedure-group.e2e.ts::custom-procedure-group",
+      "targetId": "web",
+      "instructionDigest": "b617dac04db53d14bd5e6539b65ac87b122ad16a44f0f7a1f8d0eaef4a63746c",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Entered resident name \"Dr. Test Resident\" and pressed \"Enter my logbook\". Setup completed and the Dashboard now shows \"Welcome back, Dr. Test Resident\" with an empty logbook (0 cases).",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Surgical Insights Hub"
+      },
+      {
+        "text": "Dissect. Learn. Dominate."
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Case Logbook"
+      },
+      {
+        "text": "Consolidation Sheets"
+      },
+      {
+        "text": "Attachments & Courses"
+      },
+      {
+        "role": "link",
+        "name": "Print Hospital Logbook"
+      },
+      {
+        "role": "link",
+        "name": "Log New Case"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Welcome to your logbook"
+      },
+      {
+        "text": "Confirm your details to set up your private operative logbook. The Addis Ababa University template is pre-filled — every field stays editable later."
+      },
+      {
+        "text": "Resident name"
+      },
+      {
+        "role": "textbox",
+        "name": "Resident name",
+        "placeholder": "Dr. Abebe Bekele"
+      },
+      {
+        "text": "Resident ID no."
+      },
+      {
+        "role": "textbox",
+        "name": "Resident ID no.",
+        "placeholder": "GS/1234/25"
+      },
+      {
+        "text": "PGY level"
+      },
+      {
+        "role": "option",
+        "name": "PGY-1"
+      }
+    ],
+    "endWaitMs": 11084,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

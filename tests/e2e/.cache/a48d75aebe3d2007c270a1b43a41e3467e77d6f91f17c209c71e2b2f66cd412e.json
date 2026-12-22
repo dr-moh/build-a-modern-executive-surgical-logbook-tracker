@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T15:18:58.874Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Case Logbook\"",
+        "target": {
+          "role": "link",
+          "name": "Case Logbook"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "print-from-logbook-view.e2e.ts::print-from-logbook-view",
+      "targetId": "web",
+      "instructionDigest": "0889d2a0c58af31883c3cec75da8620a2e82bfec19117e26b3d52ae79a9869b8",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped \"Case Logbook\" in the primary navigation; the Case Logbook page (/logbook) opened showing the operative record table with 1 case (001 Appendicectomy, 01/12/2026, MRN 4471), rotation/month filters, and a \"Print logbook\" link. Did not press Print logbook.",
+    "startPath": "/",
+    "endPath": "/logbook",
+    "endAnchors": [
+      {
+        "text": "Operative Record"
+      },
+      {
+        "role": "heading",
+        "name": "Case Logbook"
+      },
+      {
+        "text": "Log, edit and review every operative case with the AAU ten-column schema."
+      },
+      {
+        "role": "link",
+        "name": "Print logbook"
+      },
+      {
+        "role": "button",
+        "name": "Customize columns"
+      },
+      {
+        "role": "button",
+        "name": "Log case"
+      },
+      {
+        "text": "Rotation hospital"
+      },
+      {
+        "text": "All rotations"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Command Center"
+      },
+      {
+        "role": "heading",
+        "name": "Welcome back, Rivera"
+      },
+      {
+        "text": "Your surgical record for the April 2025 / March 2026 academic year."
+      },
+      {
+        "text": "Total Cases"
+      },
+      {
+        "text": "Logged this academic year"
+      },
+      {
+        "text": "Primary Surgeon"
+      },
+      {
+        "text": "0% of all cases"
+      },
+      {
+        "text": "First Assistant"
+      }
+    ],
+    "endWaitMs": 10865,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

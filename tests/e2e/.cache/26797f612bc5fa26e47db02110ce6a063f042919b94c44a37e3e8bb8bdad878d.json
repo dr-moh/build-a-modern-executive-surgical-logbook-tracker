@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T16:43:31.335Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Log case\"",
+        "target": {
+          "role": "button",
+          "name": "Log case"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "custom-procedure-group.e2e.ts::custom-procedure-group",
+      "targetId": "web",
+      "instructionDigest": "813e2c5a7497e291472ebefecdb5c7288c81b88bc944f3830c69b1b0cb9dff03",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed \"Log case\" on the Logbook page; the \"Log a new case\" dialog opened with Date, MRN, Age, Sex, Procedure group (Appendectomy + \"Add a custom procedure group\"), Diagnosis, Procedure, involvement level, Emergency case, Outcome, notes, and Cancel/Add case buttons. No fields filled.",
+    "startPath": "/logbook",
+    "endPath": "/logbook",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Log a new case"
+      },
+      {
+        "text": "Record the operative details for the selected rotation and month."
+      },
+      {
+        "text": "Date"
+      },
+      {
+        "text": "MRN"
+      },
+      {
+        "role": "textbox",
+        "name": "MRN",
+        "placeholder": "e.g. 1029384"
+      },
+      {
+        "text": "Age"
+      },
+      {
+        "role": "textbox",
+        "name": "Age",
+        "placeholder": "e.g. 34y 6m 12d"
+      },
+      {
+        "text": "Sex"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "image",
+        "name": "Surgical Insights Hub crest"
+      },
+      {
+        "text": "Surgical Insights Hub"
+      },
+      {
+        "text": "Dissect. Learn. Dominate."
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Case Logbook"
+      },
+      {
+        "text": "Consolidation Sheets"
+      },
+      {
+        "text": "Attachments & Courses"
+      },
+      {
+        "role": "link",
+        "name": "Print Hospital Logbook"
+      }
+    ],
+    "endWaitMs": 10898,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

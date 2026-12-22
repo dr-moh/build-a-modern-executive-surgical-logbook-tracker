@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "flows": {
+    "bulk-import-paste": {
+      "flowId": "bulk-import-paste",
+      "specDigest": "a1062c5d0333182f606fa5c05df8fe38e1bedf89c285fcb6fca1331a6327606f",
+      "status": "recorded",
+      "recordedAt": "2026-12-01T16:59:48.692Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "d120d604284cc0315263ae49222f1a1fb24fd80a8057b82d1352d63851cb2059.json",
+        "47c5edc49546d9cab320587337b909190baf3e1ebeaa44fc82194b67f2763e7e.json",
+        "5a2bcc50e3e45a8a54ff7fbe327ea7af294c520570703b5071a90c9af7a93fe3.json",
+        "0d957dc267e6d41bf60ef80759afd8eee8569bc8d6840768c8efd9517f901b8f.json",
+        "08761c629a2317653ced650dc1186ba3b8df5db6aad636c778f5dbf8afb0cac0.json",
+        "9b7efe336f2476d21d13dec4f3513c9695369af82c4a38ae9ed64d2926f67bbc.json",
+        "19de0345e584446f3fa1aaea8058802696c68edccc748606b31fe0946a3dc7e0.json"
+      ],
+      "ranAfter": [
+        "custom-procedure-group"
+      ],
+      "ranWith": [
+        "custom-procedure-group"
+      ]
+    },
+    "custom-column-and-consolidation": {
+      "flowId": "custom-column-and-consolidation",
+      "specDigest": "e4a411d1dca7470ba60d0d6a45f40cec5a0b343954f617cb8b69fd854193bc97",
+      "status": "recorded",
+      "recordedAt": "2026-12-01T13:57:33.865Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "4528d819e67eb4c802450b670b261aa22c32ec1efdcf5ec57961859f8a5606e3.json",
+        "5e17d83506780a04facc4d18850e56a3251d44a157f20622b2df90bb608a6dda.json",
+        "fc48db8ee94a327eb75c5200edff0cce037277a59e2e57d15c4a445e0b044df5.json",
+        "ac75717d800bd7f49abb76066b2556a074c813bb59838a805f336b1e1cad5341.json",
+        "ef417dc3992f11503ab16bf883f2d16b2af44ed259e6489826750ca481f88333.json"
+      ],
+      "ranAfter": [
+        "onboard-and-log-case"
+      ],
+      "ranWith": [
+        "onboard-and-log-case"
+      ]
+    },
+    "custom-procedure-group": {
+      "flowId": "custom-procedure-group",
+      "specDigest": "9e4063015eeb1e551c87dfff34a8af7239a5b281d40ff7026bf522020112f917",
+      "status": "recorded",
+      "recordedAt": "2026-12-01T16:59:48.682Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "be816cc4ddaa6e596ccb77415d0da8a9c52dbe63b85a5e5b610cd112efa34529.json",
+        "a4f3175dab5a556ebeabc090cbdc189a5034412f8561d2bae09d82d1b3d4f34b.json",
+        "c13f98d1e0b91b3eef107fac60f49773b86c64c3bc9cfcfd91ff4936779c62d5.json",
+        "26797f612bc5fa26e47db02110ce6a063f042919b94c44a37e3e8bb8bdad878d.json",
+        "ed533d8d3322fda93b63c75085a7ec83d5abb9d724f30326b82c69c6b187ccfd.json",
+        "03751ca21eb74527dfac734ae8a0c681512899dca2f3fc6e7c16dba0eb245824.json"
+      ],
+      "ranAfter": [],
+      "ranWith": []
+    },
+    "institution-profiles-and-pro": {
+      "flowId": "institution-profiles-and-pro",
+      "specDigest": "4b01a4393d474a9ff612ef716dde47cbc4e6081a7e3e3e170375dfcb01b9d957",
+      "status": "record-failed",
+      "recordedAt": "2026-12-01T18:09:09.778Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": []
+    },
+    "onboard-and-log-case": {
+      "flowId": "onboard-and-log-case",
+      "specDigest": "fc38ffccfb27fac0237d5b5e317e8ad7496592b3e1f337cbf51a98307db8ba7e",
+      "status": "recorded",
+      "recordedAt": "2026-12-01T18:09:09.771Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "3f369daf2b2d0d87bca4a8f7ac10aa1401e5d3ec5e62030c6f91b4c6da3ab57b.json",
+        "3d08191f9dc9333196289a021397247b990c17d8ef0f7b499b9c9f4ab86431ad.json",
+        "543154ff51a371fb858d1a90d8302f44769607158c6cc15e85ccd49a74f051f1.json",
+        "080591d456bc69f7112d2ac27fae95136212c934d73ded52020e10edd57d9bff.json"
+      ],
+      "noChangeSteps": [
+        5
+      ],
+      "ranAfter": [],
+      "ranWith": []
+    },
+    "print-annual-logbook": {
+      "flowId": "print-annual-logbook",
+      "specDigest": "3942a89fbbebceb06bb97195711266aefee3130542fccb8a2fc7b2b24eb6fd09",
+      "status": "recorded",
+      "recordedAt": "2026-12-01T16:59:48.693Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "1f2c2d6fda9ebb3937611112f85a2f510f87c79995f7586989fe053fc683c21a.json",
+        "dbd9a9bacb20a4696cb0b0a92ba6ef27ae60b44af2bdb686fa526374f8011351.json",
+        "2c26817c06fda8de97a2de5e935a1cfb364fc6b9196846a786f97e8be7af8ae0.json"
+      ],
+      "noChangeSteps": [
+        3
+      ],
+      "ranAfter": [
+        "bulk-import-paste",
+        "custom-procedure-group"
+      ],
+      "ranWith": [
+        "bulk-import-paste",
+        "custom-procedure-group"
+      ]
+    },
+    "print-from-logbook-view": {
+      "flowId": "print-from-logbook-view",
+      "specDigest": "839e249423d32d4c342a2791d6a7a848ef570a5f73aba650ae655ca5f0869a63",
+      "status": "recorded",
+      "recordedAt": "2026-12-01T16:59:48.679Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "be1251f5a97e68371701d324be62344d03b0906b81ed6cf24cc2e7bd14df2c17.json",
+        "a48d75aebe3d2007c270a1b43a41e3467e77d6f91f17c209c71e2b2f66cd412e.json",
+        "b344e21f10e29c9c571c310332b1fb33e4fcb97a4a57b0ce580db566987a7668.json"
+      ],
+      "ranAfter": [
+        "custom-column-and-consolidation",
+        "onboard-and-log-case",
+        "print-hospital-and-month-scope",
+        "print-hospital-logbook",
+        "theme-toggle"
+      ],
+      "ranWith": [
+        "custom-column-and-consolidation",
+        "onboard-and-log-case",
+        "print-hospital-and-month-scope",
+        "print-hospital-logbook",
+        "theme-toggle"
+      ]
+    },
+    "print-hospital-and-month-scope": {
+      "flowId": "print-hospital-and-month-scope",
+      "specDigest": "f1915c1ecb034b8b077a66c4b25d035bd00159c2385d1c0595737fab763db52b",
+      "status": "recorded",
+      "recordedAt": "2026-12-01T16:52:02.789Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "7c4e9a15ff86952ec7a53ddfc104982ed051e25906a4bfd220878444f912ddaf.json",
+        "1b3cce32fc732edc4b057218737f812316b2de9f140fef1a257f9c6ce3521646.json",
+        "e542d0b145c1e601637e6e459664a02bb68429046a9db8d13adcdeed7ee328f1.json",
+        "83399fc6ca95f1595dacc56ff86d9830eb63065f7086d82a2fa2e95f4632fc19.json"
+      ],
+      "ranAfter": [
+        "custom-column-and-consolidation",
+        "onboard-and-log-case",
+        "print-hospital-logbook",
+        "theme-toggle"
+      ],
+      "ranWith": [
+        "custom-column-and-consolidation",
+        "onboard-and-log-case",
+        "print-hospital-logbook",
+        "theme-toggle"
+      ]
+    },
+    "print-hospital-logbook": {
+      "flowId": "print-hospital-logbook",
+      "specDigest": "20d86be8f90a1c945858089371dccffc755abeb19c7a2e9574292b150caba627",
+      "status": "recorded",
+      "recordedAt": "2026-12-01T13:57:33.866Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "2dd29eb3a96b5f9a5c0cc602cd44599afb218febcebd1f6e1e58e3db96fd0573.json",
+        "78de5d2f14389ea189062b28c665e9baae1c43e382805b0f077b705c8d037cf0.json"
+      ],
+      "noChangeSteps": [
+        2
+      ],
+      "ranAfter": [
+        "custom-column-and-consolidation",
+        "onboard-and-log-case"
+      ],
+      "ranWith": [
+        "custom-column-and-consolidation",
+        "onboard-and-log-case"
+      ]
+    },
+    "print-preview": {
+      "flowId": "print-preview",
+      "specDigest": "4eaea61358d631179c7496ee1ee025a834222fc7e90222c29f17a649a32ccd50",
+      "status": "recorded",
+      "recordedAt": "2026-12-01T18:09:09.780Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "58cd4064e9f3bd4cd01f12ebbcf0d6ec113879f909b34b82961f9c5e30b2ed8d.json",
+        "d59fc23480e66e20dce45de0d0ee07ec648c8f57c44d6ae981f9344a2bfcfad5.json"
+      ],
+      "ranAfter": [
+        "onboard-and-log-case"
+      ],
+      "ranWith": [
+        "institution-profiles-and-pro",
+        "onboard-and-log-case"
+      ]
+    },
+    "theme-toggle": {
+      "flowId": "theme-toggle",
+      "specDigest": "9b01f6e73e54dae1dd1b5b41abadf82cd1fb730f8337d6b12a3e43d9a5a0f409",
+      "status": "recorded",
+      "recordedAt": "2026-12-01T13:57:33.866Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "e2bec62b9554dbfb90e7bec098830fa125576380f45c1d1a39d8758282fe9cf4.json",
+        "2ba875ae512f8c6798c4e4fdd052eaa8adf082078046f2c9a810e7c2ada6f539.json",
+        "943e5958ec106eb62a605918328bbb5cc8312505d99d7bf7e1980c001250524d.json"
+      ],
+      "ranAfter": [
+        "custom-column-and-consolidation",
+        "onboard-and-log-case",
+        "print-hospital-logbook"
+      ],
+      "ranWith": [
+        "custom-column-and-consolidation",
+        "onboard-and-log-case",
+        "print-hospital-logbook"
+      ]
+    }
+  }
+}

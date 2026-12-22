@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "print-hospital-logbook",
+    "kind": "interactive",
+    "goal": "Open the print and export view for a single hospital and confirm the AAU consolidation page and case page headings render",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the Print Hospital Logbook view",
+      "Choose the full annual logbook and show the preview"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Print"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "SURGERY LOGBOOK"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "OPERATION CONSOLIDATION SHEET"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "NAME OF TRAINEE"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Consultant Name (Block Letters)"
+      }
+    ]
+  }
+}

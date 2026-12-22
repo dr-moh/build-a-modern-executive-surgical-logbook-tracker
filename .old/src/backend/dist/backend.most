@@ -1,0 +1,683 @@
+// Version: 4.0.0
+type AcademicActivity__1005159418 =
+  {
+    course : Text;
+    courseDirector : Text;
+    date : Text;
+    id : ActivityId__453510952;
+    owner : Principal;
+    place : Text
+  };
+type AcademicActivity__469844275 =
+  {
+    course : Text;
+    courseDirector : Text;
+    date : Text;
+    id : ActivityId__677778894;
+    owner : Principal;
+    place : Text
+  };
+type AcademicActivity__56817373 =
+  {
+    course : Text;
+    courseDirector : Text;
+    date : Text;
+    id : ActivityId__326478791;
+    institutionId : InstitutionId__615925799;
+    owner : Principal;
+    place : Text
+  };
+type AccessControlState__204832294 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__325781230<Principal, UserRole__256279894>
+  };
+type ActivityId__326478791 = Nat;
+type ActivityId__453510952 = Nat;
+type ActivityId__669917265 = Nat;
+type ActivityId__677778894 = Nat;
+type AttachmentId__255963799 = Nat;
+type AttachmentId__324949922 = Nat;
+type AttachmentId__640090544 = Nat;
+type AttachmentId__830432353 = Nat;
+type CaseId__105558722 = Nat;
+type CaseId__412391289 = Nat;
+type CaseId__475917969 = Nat;
+type CaseId__727736184 = Nat;
+type CaseRecord__232100696 =
+  {
+    age : Text;
+    createdAt : Timestamp__301639476;
+    customValues : [(ColumnId__135632387, Text)];
+    date : Text;
+    diagnosis : Text;
+    emergency : Bool;
+    id : CaseId__475917969;
+    institutionId : InstitutionId__615925799;
+    involvement : Nat;
+    monthKey : Text;
+    mrn : Text;
+    outcome : Text;
+    owner : Principal;
+    pearls : Text;
+    procedure : Text;
+    procedureGroup : Text;
+    rotationId : Nat;
+    seqNo : Nat;
+    sex : Sex__550519541;
+    signature : Text;
+    updatedAt : Timestamp__301639476
+  };
+type CaseRecord__536005471 =
+  {
+    age : Text;
+    createdAt : Timestamp__203914971;
+    customValues : [(ColumnId__351378311, Text)];
+    date : Text;
+    diagnosis : Text;
+    emergency : Bool;
+    id : CaseId__412391289;
+    involvement : Nat;
+    monthKey : Text;
+    mrn : Text;
+    outcome : Text;
+    owner : Principal;
+    pearls : Text;
+    procedure : Text;
+    procedureGroup : Text;
+    rotationId : Nat;
+    seqNo : Nat;
+    sex : Sex__130771466;
+    signature : Text;
+    updatedAt : Timestamp__203914971
+  };
+type CaseRecord__680622573 =
+  {
+    age : Text;
+    createdAt : Timestamp__771871407;
+    customValues : [(ColumnId__376522189, Text)];
+    date : Text;
+    diagnosis : Text;
+    emergency : Bool;
+    id : CaseId__105558722;
+    involvement : Nat;
+    monthKey : Text;
+    mrn : Text;
+    outcome : Text;
+    owner : Principal;
+    pearls : Text;
+    procedure : Text;
+    procedureGroup : Text;
+    rotationId : Nat;
+    seqNo : Nat;
+    sex : Sex__679836582;
+    signature : Text;
+    updatedAt : Timestamp__771871407
+  };
+type CaseState__194011908 = {var nextCaseId : Nat; var nextColumnId : Nat};
+type CaseState__570079253 = {var nextCaseId : Nat; var nextColumnId : Nat};
+type CheckoutState__519653196 =
+  {var sessions : Map__325781230<Text, Principal>};
+type ColumnId__135632387 = Nat;
+type ColumnId__351378311 = Nat;
+type ColumnId__376522189 = Nat;
+type ColumnId__768482214 = Nat;
+type CustomColumn__299215085 =
+  {
+    header : Text;
+    id : ColumnId__376522189;
+    order : Nat;
+    owner : Principal;
+    visible : Bool
+  };
+type CustomColumn__78496352 =
+  {
+    header : Text;
+    id : ColumnId__351378311;
+    order : Nat;
+    owner : Principal;
+    visible : Bool
+  };
+type CustomColumn__920003321 =
+  {
+    header : Text;
+    id : ColumnId__135632387;
+    institutionId : InstitutionId__615925799;
+    order : Nat;
+    owner : Principal;
+    visible : Bool
+  };
+type Data__665548332<K, V> =
+  {var count : Nat__428897543; kvs : [var ?(K, V)]};
+type DateFormat__923660669 = {#DMY; #MDY};
+type DateFormat__982397057 = {#DMY; #MDY};
+type InstitutionId__615925799 = Nat;
+type InstitutionId__896225795 = Nat;
+type InstitutionProfile__179751820 =
+  {
+    academicYear : Text;
+    country : Text;
+    dateFormat : DateFormat__923660669;
+    id : InstitutionId__896225795;
+    pageSize : PageSize__554624670;
+    pgyLevel : Text;
+    primaryHospital : Text;
+    residentIdNo : Text;
+    residentName : Text;
+    roleLegend : Text;
+    rotations : [RotationHospital__820476856];
+    secondaryHeader : Text;
+    specialty : Text;
+    universityName : Text;
+    updatedAt : Timestamp__160429350
+  };
+type InstitutionProfile__738513685 =
+  {
+    academicYear : Text;
+    country : Text;
+    dateFormat : DateFormat__982397057;
+    id : InstitutionId__615925799;
+    pageSize : PageSize__898072231;
+    pgyLevel : Text;
+    primaryHospital : Text;
+    residentIdNo : Text;
+    residentName : Text;
+    roleLegend : Text;
+    rotations : [RotationHospital__878357043];
+    secondaryHeader : Text;
+    specialty : Text;
+    universityName : Text;
+    updatedAt : Timestamp__301639476
+  };
+type InstitutionState__856392731 = {var nextInstitutionId : Nat};
+type Internal__617616743<K, V> =
+  {children : [var ?Node__400757006<K, V>]; data : Data__665548332<K, V>};
+type Leaf__911158411<K, V> = {data : Data__665548332<K, V>};
+type Map__30440623<K, V> =
+  {var root : Node__400757006<K, V>; var size : Nat__428897543};
+type Map__325781230<K, V> = Map__51224778<K, V>;
+type Map__51224778<K, V> = Map__30440623<K, V>;
+type Nat__428897543 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewAcademicActivity__976797444 =
+  {
+    course : Text;
+    courseDirector : Text;
+    date : Text;
+    id : ActivityId__669917265;
+    institutionId : InstitutionId__896225795;
+    owner : Principal;
+    place : Text
+  };
+type NewActor__650323642 =
+  {
+    accessControlState : AccessControlState__204832294;
+    activeInstitution : Map__325781230<Principal, InstitutionId__896225795>;
+    activities :
+      Map__325781230<Principal,
+                      Map__325781230<ActivityId__669917265,
+                                      NewAcademicActivity__976797444>>;
+    attachments :
+      Map__325781230<Principal,
+                      Map__325781230<AttachmentId__830432353,
+                                      NewTrainingAttachment__591646510>>;
+    caseState : OldCaseState__835923;
+    cases :
+      Map__325781230<Principal,
+                      Map__325781230<CaseId__727736184,
+                                      NewCaseRecord__126540025>>;
+    checkoutState : CheckoutState__519653196;
+    columns :
+      Map__325781230<Principal,
+                      Map__325781230<ColumnId__768482214,
+                                      NewCustomColumn__857409123>>;
+    institutionState : InstitutionState__856392731;
+    institutions :
+      Map__325781230<Principal,
+                      Map__325781230<InstitutionId__896225795,
+                                      InstitutionProfile__179751820>>;
+    proState : ProState__335171680;
+    procedureGroups :
+      Map__325781230<Principal,
+                      Map__325781230<ProcedureGroupId__1003264818,
+                                      NewProcedureGroup__347146839>>;
+    profiles : Map__325781230<Principal, OldResidentProfile__1040676515>;
+    recordState : RecordState__591415585;
+    stripeState : StripeState__989697887
+  };
+type NewActor__763220915 =
+  {
+    accessControlState : AccessControlState__204832294;
+    activities :
+      Map__325781230<Principal,
+                      Map__325781230<ActivityId__677778894,
+                                      AcademicActivity__469844275>>;
+    attachments :
+      Map__325781230<Principal,
+                      Map__325781230<AttachmentId__255963799,
+                                      TrainingAttachment__33490564>>;
+    caseState : NewCaseState__837103268;
+    cases :
+      Map__325781230<Principal,
+                      Map__325781230<CaseId__412391289, CaseRecord__536005471>>;
+    columns :
+      Map__325781230<Principal,
+                      Map__325781230<ColumnId__351378311,
+                                      CustomColumn__78496352>>;
+    procedureGroups :
+      Map__325781230<Principal,
+                      Map__325781230<ProcedureGroupId__593854018,
+                                      ProcedureGroup__789960164>>;
+    profiles : Map__325781230<Principal, ResidentProfile__342841360>;
+    recordState : RecordState__1073598493
+  };
+type NewActor__769816496 =
+  {
+    accessControlState : AccessControlState__204832294;
+    activities :
+      Map__325781230<Principal,
+                      Map__325781230<ActivityId__453510952,
+                                      AcademicActivity__1005159418>>;
+    attachments :
+      Map__325781230<Principal,
+                      Map__325781230<AttachmentId__324949922,
+                                      TrainingAttachment__694345075>>;
+    caseState : CaseState__194011908;
+    cases :
+      Map__325781230<Principal,
+                      Map__325781230<CaseId__105558722, CaseRecord__680622573>>;
+    columns :
+      Map__325781230<Principal,
+                      Map__325781230<ColumnId__376522189,
+                                      CustomColumn__299215085>>;
+    profiles : Map__325781230<Principal, ResidentProfile__319947854>;
+    recordState : RecordState__875336325
+  };
+type NewCaseRecord__126540025 =
+  {
+    age : Text;
+    createdAt : Timestamp__160429350;
+    customValues : [(ColumnId__768482214, Text)];
+    date : Text;
+    diagnosis : Text;
+    emergency : Bool;
+    id : CaseId__727736184;
+    institutionId : InstitutionId__896225795;
+    involvement : Nat;
+    monthKey : Text;
+    mrn : Text;
+    outcome : Text;
+    owner : Principal;
+    pearls : Text;
+    procedure : Text;
+    procedureGroup : Text;
+    rotationId : Nat;
+    seqNo : Nat;
+    sex : Sex__95238076;
+    signature : Text;
+    updatedAt : Timestamp__160429350
+  };
+type NewCaseState__837103268 =
+  {
+    var nextCaseId : Nat;
+    var nextColumnId : Nat;
+    var nextProcedureGroupId : Nat
+  };
+type NewCustomColumn__857409123 =
+  {
+    header : Text;
+    id : ColumnId__768482214;
+    institutionId : InstitutionId__896225795;
+    order : Nat;
+    owner : Principal;
+    visible : Bool
+  };
+type NewProcedureGroup__347146839 =
+  {
+    id : ProcedureGroupId__1003264818;
+    institutionId : InstitutionId__896225795;
+    name : Text;
+    order : Nat;
+    owner : Principal
+  };
+type NewTrainingAttachment__591646510 =
+  {
+    consultantName : Text;
+    consultantSignature : Text;
+    finishMonth : Text;
+    hospital : Text;
+    id : AttachmentId__830432353;
+    institutionId : InstitutionId__896225795;
+    owner : Principal;
+    speciality : Text;
+    startMonth : Text
+  };
+type Node__400757006<K, V> =
+  {#internal : Internal__617616743<K, V>; #leaf : Leaf__911158411<K, V>};
+type OldAcademicActivity__125265928 =
+  {
+    course : Text;
+    courseDirector : Text;
+    date : Text;
+    id : ActivityId__669917265;
+    owner : Principal;
+    place : Text
+  };
+type OldActor__512000055 =
+  {
+    accessControlState : AccessControlState__204832294;
+    activities :
+      Map__325781230<Principal,
+                      Map__325781230<ActivityId__669917265,
+                                      OldAcademicActivity__125265928>>;
+    attachments :
+      Map__325781230<Principal,
+                      Map__325781230<AttachmentId__830432353,
+                                      OldTrainingAttachment__879980707>>;
+    caseState : OldCaseState__835923;
+    cases :
+      Map__325781230<Principal,
+                      Map__325781230<CaseId__727736184,
+                                      OldCaseRecord__596661438>>;
+    columns :
+      Map__325781230<Principal,
+                      Map__325781230<ColumnId__768482214,
+                                      OldCustomColumn__351857135>>;
+    procedureGroups :
+      Map__325781230<Principal,
+                      Map__325781230<ProcedureGroupId__1003264818,
+                                      OldProcedureGroup__762013948>>;
+    profiles : Map__325781230<Principal, OldResidentProfile__1040676515>;
+    recordState : RecordState__591415585
+  };
+type OldActor__512397517 = {};
+type OldActor__585844889 =
+  {
+    accessControlState : AccessControlState__204832294;
+    activities :
+      Map__325781230<Principal,
+                      Map__325781230<ActivityId__677778894,
+                                      AcademicActivity__469844275>>;
+    attachments :
+      Map__325781230<Principal,
+                      Map__325781230<AttachmentId__255963799,
+                                      TrainingAttachment__33490564>>;
+    caseState : CaseState__570079253;
+    cases :
+      Map__325781230<Principal,
+                      Map__325781230<CaseId__412391289, CaseRecord__536005471>>;
+    columns :
+      Map__325781230<Principal,
+                      Map__325781230<ColumnId__351378311,
+                                      CustomColumn__78496352>>;
+    profiles : Map__325781230<Principal, ResidentProfile__342841360>;
+    recordState : RecordState__1073598493
+  };
+type OldCaseRecord__596661438 =
+  {
+    age : Text;
+    createdAt : Timestamp__160429350;
+    customValues : [(ColumnId__768482214, Text)];
+    date : Text;
+    diagnosis : Text;
+    emergency : Bool;
+    id : CaseId__727736184;
+    involvement : Nat;
+    monthKey : Text;
+    mrn : Text;
+    outcome : Text;
+    owner : Principal;
+    pearls : Text;
+    procedure : Text;
+    procedureGroup : Text;
+    rotationId : Nat;
+    seqNo : Nat;
+    sex : Sex__95238076;
+    signature : Text;
+    updatedAt : Timestamp__160429350
+  };
+type OldCaseState__835923 =
+  {
+    var nextCaseId : Nat;
+    var nextColumnId : Nat;
+    var nextProcedureGroupId : Nat
+  };
+type OldCustomColumn__351857135 =
+  {
+    header : Text;
+    id : ColumnId__768482214;
+    order : Nat;
+    owner : Principal;
+    visible : Bool
+  };
+type OldProcedureGroup__762013948 =
+  {
+    id : ProcedureGroupId__1003264818;
+    name : Text;
+    order : Nat;
+    owner : Principal
+  };
+type OldResidentProfile__1040676515 =
+  {
+    academicYear : Text;
+    bilingualHeader : Bool;
+    owner : Principal;
+    pgyLevel : Text;
+    primaryHospital : Text;
+    residentIdNo : Text;
+    residentName : Text;
+    rotations : [RotationHospital__820476856];
+    universityName : Text;
+    updatedAt : Timestamp__160429350
+  };
+type OldTrainingAttachment__879980707 =
+  {
+    consultantName : Text;
+    consultantSignature : Text;
+    finishMonth : Text;
+    hospital : Text;
+    id : AttachmentId__830432353;
+    owner : Principal;
+    speciality : Text;
+    startMonth : Text
+  };
+type PageSize__554624670 = {#A4; #Letter};
+type PageSize__898072231 = {#A4; #Letter};
+type ProState__335171680 = {var pro : Map__325781230<Principal, Bool>};
+type ProcedureGroupId__1003264818 = Nat;
+type ProcedureGroupId__593854018 = Nat;
+type ProcedureGroupId__597114358 = Nat;
+type ProcedureGroup__1011979939 =
+  {
+    id : ProcedureGroupId__597114358;
+    institutionId : InstitutionId__615925799;
+    name : Text;
+    order : Nat;
+    owner : Principal
+  };
+type ProcedureGroup__789960164 =
+  {
+    id : ProcedureGroupId__593854018;
+    name : Text;
+    order : Nat;
+    owner : Principal
+  };
+type RecordState__1073598493 =
+  {var nextActivityId : Nat; var nextAttachmentId : Nat};
+type RecordState__591415585 =
+  {var nextActivityId : Nat; var nextAttachmentId : Nat};
+type RecordState__875336325 =
+  {var nextActivityId : Nat; var nextAttachmentId : Nat};
+type ResidentProfile__319947854 =
+  {
+    academicYear : Text;
+    bilingualHeader : Bool;
+    owner : Principal;
+    pgyLevel : Text;
+    primaryHospital : Text;
+    residentIdNo : Text;
+    residentName : Text;
+    rotations : [RotationHospital__47332766];
+    universityName : Text;
+    updatedAt : Timestamp__771871407
+  };
+type ResidentProfile__342841360 =
+  {
+    academicYear : Text;
+    bilingualHeader : Bool;
+    owner : Principal;
+    pgyLevel : Text;
+    primaryHospital : Text;
+    residentIdNo : Text;
+    residentName : Text;
+    rotations : [RotationHospital__375171741];
+    universityName : Text;
+    updatedAt : Timestamp__203914971
+  };
+type ResidentProfile__671393063 =
+  {
+    academicYear : Text;
+    bilingualHeader : Bool;
+    owner : Principal;
+    pgyLevel : Text;
+    primaryHospital : Text;
+    residentIdNo : Text;
+    residentName : Text;
+    rotations : [RotationHospital__878357043];
+    universityName : Text;
+    updatedAt : Timestamp__301639476
+  };
+type RotationHospital__375171741 = {id : Nat; name : Text; speciality : Text};
+type RotationHospital__47332766 = {id : Nat; name : Text; speciality : Text};
+type RotationHospital__820476856 = {id : Nat; name : Text; speciality : Text};
+type RotationHospital__878357043 = {id : Nat; name : Text; speciality : Text};
+type Sex__130771466 = {#F; #M};
+type Sex__550519541 = {#F; #M};
+type Sex__679836582 = {#F; #M};
+type Sex__95238076 = {#F; #M};
+type StripeConfiguration__511900954 =
+  {allowedCountries : [Text]; secretKey : Text};
+type StripeConfiguration__866172254 =
+  {allowedCountries : [Text]; secretKey : Text};
+type StripeState__989697887 =
+  {var configuration : ?StripeConfiguration__511900954};
+type Timestamp__160429350 = Int;
+type Timestamp__203914971 = Int;
+type Timestamp__301639476 = Int;
+type Timestamp__771871407 = Int;
+type TrainingAttachment__206097973 =
+  {
+    consultantName : Text;
+    consultantSignature : Text;
+    finishMonth : Text;
+    hospital : Text;
+    id : AttachmentId__640090544;
+    institutionId : InstitutionId__615925799;
+    owner : Principal;
+    speciality : Text;
+    startMonth : Text
+  };
+type TrainingAttachment__33490564 =
+  {
+    consultantName : Text;
+    consultantSignature : Text;
+    finishMonth : Text;
+    hospital : Text;
+    id : AttachmentId__255963799;
+    owner : Principal;
+    speciality : Text;
+    startMonth : Text
+  };
+type TrainingAttachment__694345075 =
+  {
+    consultantName : Text;
+    consultantSignature : Text;
+    finishMonth : Text;
+    hospital : Text;
+    id : AttachmentId__324949922;
+    owner : Principal;
+    speciality : Text;
+    startMonth : Text
+  };
+type UserRole__256279894 = {#admin; #guest; #user};
+{
+  "00000000_000000" : OldActor__512397517 -> NewActor__769816496;
+  "20261201_120000" : (old : OldActor__585844889) -> NewActor__763220915;
+  "20261202_090000" : (old : OldActor__512000055) -> NewActor__650323642
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__325781230<Principal, UserRole__256279894>
+    };
+  stable activeInstitution :
+    {
+      var root : Node__400757006<Principal, InstitutionId__615925799>;
+      var size : Nat__428897543
+    };
+  stable activities :
+    {
+      var root :
+        Node__400757006<Principal,
+                         Map__325781230<ActivityId__326478791,
+                                         AcademicActivity__56817373>>;
+      var size : Nat__428897543
+    };
+  stable attachments :
+    {
+      var root :
+        Node__400757006<Principal,
+                         Map__325781230<AttachmentId__640090544,
+                                         TrainingAttachment__206097973>>;
+      var size : Nat__428897543
+    };
+  stable caseState :
+    {
+      var nextCaseId : Nat;
+      var nextColumnId : Nat;
+      var nextProcedureGroupId : Nat
+    };
+  stable cases :
+    {
+      var root :
+        Node__400757006<Principal,
+                         Map__325781230<CaseId__475917969,
+                                         CaseRecord__232100696>>;
+      var size : Nat__428897543
+    };
+  stable checkoutState : {var sessions : Map__325781230<Text, Principal>};
+  stable columns :
+    {
+      var root :
+        Node__400757006<Principal,
+                         Map__325781230<ColumnId__135632387,
+                                         CustomColumn__920003321>>;
+      var size : Nat__428897543
+    };
+  stable institutionState : {var nextInstitutionId : Nat};
+  stable institutions :
+    {
+      var root :
+        Node__400757006<Principal,
+                         Map__325781230<InstitutionId__615925799,
+                                         InstitutionProfile__738513685>>;
+      var size : Nat__428897543
+    };
+  stable proState : {var pro : Map__325781230<Principal, Bool>};
+  stable procedureGroups :
+    {
+      var root :
+        Node__400757006<Principal,
+                         Map__325781230<ProcedureGroupId__597114358,
+                                         ProcedureGroup__1011979939>>;
+      var size : Nat__428897543
+    };
+  stable profiles :
+    {
+      var root : Node__400757006<Principal, ResidentProfile__671393063>;
+      var size : Nat__428897543
+    };
+  stable recordState : {var nextActivityId : Nat; var nextAttachmentId : Nat};
+  stable stripeState : {var configuration : ?StripeConfiguration__866172254}
+};

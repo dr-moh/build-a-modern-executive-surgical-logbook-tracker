@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T16:43:56.534Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"1 | 12/03/2024 | MRN-1001 | 34 | M | Ac…\" into textbox \"Paste rows\" in \"Bulk import cases\"",
+        "target": {
+          "role": "textbox",
+          "name": "Paste rows",
+          "placeholder": "No. Date MRN AGE SEX DIAGNOSIS PROCEDURE IV't OUTCOME 1 12/03/2025 1029384 34y M Acute appendicitis Laparoscopic appendicectomy 2 E Stable 2 14/03/2025 2048576 52y F Gallstone disease Laparoscopic cholecystectomy 1 Stable",
+          "within": "Bulk import cases"
+        },
+        "value": "1 | 12/03/2024 | MRN-1001 | 34 | M | Acute appendicitis | Appendectomy | 2 | Improved"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Parse rows\" in \"Bulk import cases\"",
+        "target": {
+          "role": "button",
+          "name": "Parse rows",
+          "within": "Bulk import cases"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "bulk-import-paste.e2e.ts::bulk-import-paste",
+      "targetId": "web",
+      "instructionDigest": "9462a6087041fc23924dfb130b05dc2eac1c9abacdda422ac6d98de0de2bf3c0",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pasted the row \"1 | 12/03/2024 | MRN-1001 | 34 | M | Acute appendicitis | Appendectomy | 2 | Improved\" into the Bulk import cases dialog and pressed Parse rows. The preview now shows 1 row ready (2024-03-12, MRN-1001, 34, M, Acute appendicitis, Appendectomy, IV't 2, Improved) and the button reads \"…",
+    "startPath": "/logbook",
+    "endPath": "/logbook",
+    "endAnchors": [
+      {
+        "text": "1 row ready"
+      },
+      {
+        "role": "textbox",
+        "name": "Paste rows",
+        "text": "1 | 12/03/2024 | MRN-1001 | 34 | M | Acute appendicitis | Appendectomy | 2 | Improved",
+        "placeholder": "No. Date MRN AGE SEX DIAGNOSIS PROCEDURE IV't OUTCOME 1 12/03/2025 1029384 34y M Acute appendicitis Laparoscopic appendicectomy 2 E Stable 2 14/03/2025 2048576 52y F Gallstone disease Laparoscopic cholecystectomy 1 Stable",
+        "value": "1 | 12/03/2024 | MRN-1001 | 34 | M | Acute appendicitis | Appendectomy | 2 | Improved"
+      },
+      {
+        "text": "Import preview"
+      },
+      {
+        "text": "1 row"
+      },
+      {
+        "role": "columnheader",
+        "name": "Date"
+      },
+      {
+        "role": "columnheader",
+        "name": "MRN"
+      },
+      {
+        "role": "columnheader",
+        "name": "Age"
+      },
+      {
+        "role": "columnheader",
+        "name": "Sex"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "0 rows ready"
+      },
+      {
+        "role": "textbox",
+        "name": "Paste rows",
+        "placeholder": "No. Date MRN AGE SEX DIAGNOSIS PROCEDURE IV't OUTCOME 1 12/03/2025 1029384 34y M Acute appendicitis Laparoscopic appendicectomy 2 E Stable 2 14/03/2025 2048576 52y F Gallstone disease Laparoscopic cholecystectomy 1 Stable"
+      },
+      {
+        "role": "button",
+        "name": "Import all 0 cases"
+      }
+    ],
+    "endWaitMs": 10878,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T16:59:22.206Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Case Logbook\"",
+        "target": {
+          "role": "link",
+          "name": "Case Logbook"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Bulk import\"",
+        "target": {
+          "role": "button",
+          "name": "Bulk import"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"my logbook\" into textbox \"Paste rows\" in \"Bulk import cases\"",
+        "target": {
+          "role": "textbox",
+          "name": "Paste rows",
+          "placeholder": "No. Date MRN AGE SEX DIAGNOSIS PROCEDURE IV't OUTCOME 1 12/03/2025 1029384 34y M Acute appendicitis Laparoscopic appendicectomy 2 E Stable 2 14/03/2025 2048576 52y F Gallstone disease Laparoscopic cholecystectomy 1 Stable",
+          "within": "Bulk import cases"
+        },
+        "value": "my logbook"
+      },
+      {
+        "name": "press",
+        "summary": "press \"Enter\" on textbox \"Paste rows\" in \"Bulk import cases\"",
+        "target": {
+          "role": "textbox",
+          "name": "Paste rows",
+          "text": "my logbook",
+          "placeholder": "No. Date MRN AGE SEX DIAGNOSIS PROCEDURE IV't OUTCOME 1 12/03/2025 1029384 34y M Acute appendicitis Laparoscopic appendicectomy 2 E Stable 2 14/03/2025 2048576 52y F Gallstone disease Laparoscopic cholecystectomy 1 Stable",
+          "within": "Bulk import cases"
+        },
+        "key": "Enter"
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "bulk-import-paste.e2e.ts::bulk-import-paste",
+      "targetId": "web",
+      "instructionDigest": "b617dac04db53d14bd5e6539b65ac87b122ad16a44f0f7a1f8d0eaef4a63746c",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "In the \"Bulk import cases\" dialog, typed \"my logbook\" into the Paste rows textbox and pressed Enter; the textbox now holds \"my logbook\" with a newline. Dialog still open with 0 rows ready.",
+    "startPath": "/",
+    "endPath": "/logbook",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Bulk import cases"
+      },
+      {
+        "text": "Paste rows copied from Word, Excel, CSV or a PDF table, review the preview, then import them all into one rotation."
+      },
+      {
+        "text": "Hospital / Rotation"
+      },
+      {
+        "text": "TASH - GI & Endocrine · General Surgery"
+      },
+      {
+        "text": "Import summary"
+      },
+      {
+        "text": "Paste rows"
+      },
+      {
+        "role": "textbox",
+        "name": "Paste rows",
+        "text": "my logbook",
+        "placeholder": "No. Date MRN AGE SEX DIAGNOSIS PROCEDURE IV't OUTCOME 1 12/03/2025 1029384 34y M Acute appendicitis Laparoscopic appendicectomy 2 E Stable 2 14/03/2025 2048576 52y F Gallstone disease Laparoscopic cholecystectomy 1 Stable",
+        "value": "my logbook"
+      },
+      {
+        "role": "button",
+        "name": "Parse rows"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "image",
+        "name": "Surgical Insights Hub crest"
+      },
+      {
+        "text": "Surgical Insights Hub"
+      },
+      {
+        "text": "Dissect. Learn. Dominate."
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Case Logbook"
+      },
+      {
+        "text": "Consolidation Sheets"
+      },
+      {
+        "text": "Attachments & Courses"
+      },
+      {
+        "role": "link",
+        "name": "Print Hospital Logbook"
+      }
+    ],
+    "endWaitMs": 10704,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

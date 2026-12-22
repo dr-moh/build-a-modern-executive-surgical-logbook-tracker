@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "institution-profiles-and-pro",
+    "kind": "interactive",
+    "goal": "The trainee opens Profile & Institution Settings, sees the active institution profile and the Pro upgrade path",
+    "requirementIndexes": [
+      6,
+      7,
+      8,
+      10
+    ],
+    "acceptanceCriteriaIndexes": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "steps": [
+      "Sign in",
+      "Press the Addis Ababa University (AAU / TASH) preset and press Enter my logbook",
+      "Open the profile menu and press Profile & Institution Settings",
+      "Press Add Another Institution Profile"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Set up your logbook"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "My Institutions"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Active"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Surgical Insights Hub Pro"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Subscribe via Stripe"
+      }
+    ]
+  }
+}

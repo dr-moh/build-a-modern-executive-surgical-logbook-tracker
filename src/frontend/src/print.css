@@ -1,0 +1,92 @@
+/*
+ * Print stylesheet entry point.
+ * Printed logbook pages are always crisp black-on-white, regardless of the
+ * active theme. The page size follows the active institution profile (A4 or
+ * US Letter) via a `print-document--letter` class on the document root.
+ */
+
+@page {
+  size: A4;
+  margin: 14mm 12mm;
+}
+
+/* US Letter page setup when the active profile selects it. */
+@media print {
+  .print-document--letter {
+    /* The @page size is set below via a named page. */
+  }
+}
+
+@page letter {
+  size: Letter;
+  margin: 0.55in 0.5in;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  /* Hide the app chrome — only the logbook pages print. */
+  header,
+  footer,
+  nav,
+  [data-print-hide] {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+
+  .print-page {
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    border: none !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .print-page * {
+    color: #000000 !important;
+    border-color: #000000 !important;
+    background: transparent !important;
+  }
+
+  .print-page table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .print-page th,
+  .print-page td {
+    border: 1px solid #000000 !important;
+    padding: 3px 5px;
+    font-size: 9pt;
+  }
+
+  .print-page thead {
+    display: table-header-group;
+  }
+
+  .print-page tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-page-break {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  /* US Letter: switch the named page for every printed sheet. */
+  .print-document--letter .print-page {
+    page: letter;
+  }
+}

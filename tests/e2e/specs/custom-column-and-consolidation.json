@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "custom-column-and-consolidation",
+    "kind": "interactive",
+    "goal": "Add a custom Attending Surgeon column, fill it on the logged case, then check the consolidation sheet totals",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the Case Logbook tab",
+      "Add a custom column named Attending Surgeon",
+      "Set the Attending Surgeon value on the case with MRN 123456 to Dr. Bekele",
+      "Open the Consolidation Sheets tab"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Case Logbook"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "123456"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Attending Surgeon"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Dr. Bekele"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Total"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Appendectomy"
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T13:56:35.746Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Close\" in \"Customize columns\"",
+        "target": {
+          "role": "button",
+          "name": "Close",
+          "within": "Customize columns"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap cell \"—\" in \"001\" (2 of 2)",
+        "target": {
+          "role": "cell",
+          "name": "—",
+          "within": "001",
+          "position": {
+            "index": 1,
+            "of": 2
+          }
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Edit case 001\" in \"001\"",
+        "target": {
+          "role": "button",
+          "name": "Edit case 001",
+          "within": "001"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"Dr. Bekele\" into textbox \"Attending Surgeon\" in \"Edit case\"",
+        "target": {
+          "role": "textbox",
+          "name": "Attending Surgeon",
+          "within": "Edit case"
+        },
+        "value": "Dr. Bekele"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save changes\" in \"Edit case\"",
+        "target": {
+          "role": "button",
+          "name": "Save changes",
+          "within": "Edit case"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "custom-column-and-consolidation.e2e.ts::custom-column-and-consolidation",
+      "targetId": "web",
+      "instructionDigest": "42122ef0edffb32cb6ac0bfc7274501bb639d95ae56f76388b3a5e643cbdebcf",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened Edit case 001 (MRN 123456), typed \"Dr. Bekele\" into the Attending Surgeon field and saved. The logbook row for MRN 123456 now shows \"Dr. Bekele\" in the Attending Surgeon column.",
+    "startPath": "/logbook",
+    "endPath": "/logbook",
+    "endAnchors": [
+      {
+        "role": "image",
+        "name": "Surgical Insights Hub crest"
+      },
+      {
+        "text": "Surgical Insights Hub"
+      },
+      {
+        "text": "Dissect. Learn. Dominate."
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Case Logbook"
+      },
+      {
+        "text": "Consolidation Sheets"
+      },
+      {
+        "text": "Attachments & Courses"
+      },
+      {
+        "role": "link",
+        "name": "Print Hospital Logbook"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Customize columns"
+      },
+      {
+        "text": "Add your own columns, rename headers, reorder or hide them. Stored values are always preserved."
+      },
+      {
+        "role": "textbox",
+        "name": "New column header, e.g. Blood Loss",
+        "placeholder": "New column header, e.g. Blood Loss"
+      },
+      {
+        "role": "button",
+        "name": "Add"
+      },
+      {
+        "role": "button",
+        "name": "Move Attending Surgeon up"
+      },
+      {
+        "role": "button",
+        "name": "Move Attending Surgeon down"
+      },
+      {
+        "role": "button",
+        "name": "Hide Attending Surgeon"
+      },
+      {
+        "role": "button",
+        "name": "Delete Attending Surgeon"
+      }
+    ],
+    "endWaitMs": 11386,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

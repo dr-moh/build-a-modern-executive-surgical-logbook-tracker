@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T16:43:56.535Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Import all 1 case\" in \"Bulk import cases\"",
+        "target": {
+          "role": "button",
+          "name": "Import all 1 case",
+          "within": "Bulk import cases"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "bulk-import-paste.e2e.ts::bulk-import-paste",
+      "targetId": "web",
+      "instructionDigest": "3501a87b45ca4bcb56ad5f2fe28945550e1ee56ffafe50ca32705bf1e256b487",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed \"Import all 1 case\" in the Bulk import cases dialog; the dialog closed and the logbook now shows 3 cases, including the new case 003 (12/03/2024, MRN-1001, 34, M, Acute appendicitis, Appendectomy, IV't 2, Improved).",
+    "startPath": "/logbook",
+    "endPath": "/logbook",
+    "endAnchors": [
+      {
+        "role": "image",
+        "name": "Surgical Insights Hub crest"
+      },
+      {
+        "text": "Surgical Insights Hub"
+      },
+      {
+        "text": "Dissect. Learn. Dominate."
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Case Logbook"
+      },
+      {
+        "text": "Consolidation Sheets"
+      },
+      {
+        "text": "Attachments & Courses"
+      },
+      {
+        "role": "link",
+        "name": "Print Hospital Logbook"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Bulk import cases"
+      },
+      {
+        "text": "Paste rows copied from Word, Excel, CSV or a PDF table, review the preview, then import them all into one rotation."
+      },
+      {
+        "text": "Hospital / Rotation"
+      },
+      {
+        "text": "TASH - GI & Endocrine · General Surgery"
+      },
+      {
+        "text": "Import summary"
+      },
+      {
+        "text": "TASH - GI & Endocrine"
+      },
+      {
+        "text": "1 row ready"
+      },
+      {
+        "text": "Paste rows"
+      }
+    ],
+    "endWaitMs": 11319,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "bulk-import-paste",
+    "kind": "interactive",
+    "goal": "Paste tab-separated rows with serial numbers and import them into a hospital",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Enter the resident name and press Enter my logbook",
+      "Open the Logbook page",
+      "Press Bulk Import / Paste",
+      "Paste the rows 1 | 12/03/2024 | MRN-1001 | 34 | M | Acute appendicitis | Appendectomy | 2 | Improved and press Parse rows",
+      "Press Import All 1 Cases",
+      "Open the Consolidation page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Case Logbook"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Bulk Import Cases"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Import Preview"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "MRN-1001"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Acute appendicitis"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Case Logbook"
+      },
+      {
+        "afterStep": 6,
+        "expectText": "Appendectomy"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T15:18:36.796Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Single hospital One rotation's consolid…\" in \"What to print\"",
+        "target": {
+          "role": "button",
+          "name": "Single hospital One rotation's consolidation sheet and monthly case pages.",
+          "within": "What to print"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "print-hospital-and-month-scope.e2e.ts::print-hospital-and-month-scope",
+      "targetId": "web",
+      "instructionDigest": "ef86921384cc767aad1c7b2ad3539fb8fb01e826e994b2ecc6da6e8259674cc4",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Selected the \"Single hospital\" scope on /print; it is now pressed and a \"Hospital / Rotation\" combobox appeared showing \"TASH - GI & Endocrine · General Surgery\", with the preview showing that hospital's consolidation sheet and December 2026 case page.",
+    "startPath": "/print",
+    "endPath": "/print",
+    "endAnchors": [
+      {
+        "text": "Hospital / Rotation"
+      },
+      {
+        "text": "TASH - GI & Endocrine · General Surgery"
+      },
+      {
+        "role": "button",
+        "name": "Single hospital One rotation's consolidation sheet and monthly case pages.",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "Full annual logbook Cover, notes, attachments, consolidation sheets and all case pages."
+      },
+      {
+        "role": "combobox",
+        "name": "Hospital / Rotation"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Full annual logbook · April 2025 / March 2026"
+      },
+      {
+        "text": "TIKUR ANBESSA SPECIALIZED HOSPITAL"
+      },
+      {
+        "text": "Annual Operative Record"
+      },
+      {
+        "text": "Name of Trainee"
+      },
+      {
+        "text": "ID. No."
+      },
+      {
+        "text": "Training Level"
+      },
+      {
+        "text": "PGY-2"
+      },
+      {
+        "text": "University"
+      }
+    ],
+    "endWaitMs": 10867,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

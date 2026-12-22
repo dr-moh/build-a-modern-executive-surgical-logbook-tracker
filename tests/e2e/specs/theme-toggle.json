@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "theme-toggle",
+    "kind": "interactive",
+    "goal": "Switch the workspace between dark and light while the print preview stays black-on-white",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Switch the workspace theme to light",
+      "Open the Print Hospital Logbook view"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "SURGERY LOGBOOK"
+      }
+    ]
+  }
+}

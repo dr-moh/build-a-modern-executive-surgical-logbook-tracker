@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T15:18:18.775Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Log New Case\" (1 of 2)",
+        "target": {
+          "role": "link",
+          "name": "Log New Case",
+          "position": {
+            "index": 0,
+            "of": 2
+          }
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Log case\"",
+        "target": {
+          "role": "button",
+          "name": "Log case"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"4471\" into textbox \"MRN\" in \"Log a new case\"",
+        "target": {
+          "role": "textbox",
+          "name": "MRN",
+          "placeholder": "e.g. 1029384",
+          "within": "Log a new case"
+        },
+        "value": "4471"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Acute appendicitis\" into textbox \"Diagnosis\" in \"Log a new case\"",
+        "target": {
+          "role": "textbox",
+          "name": "Diagnosis",
+          "placeholder": "e.g. Acute appendicitis",
+          "within": "Log a new case"
+        },
+        "value": "Acute appendicitis"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Appendicectomy\" into textbox \"Procedure\" in \"Log a new case\"",
+        "target": {
+          "role": "textbox",
+          "name": "Procedure",
+          "placeholder": "e.g. Laparoscopic appendicectomy",
+          "within": "Log a new case"
+        },
+        "value": "Appendicectomy"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Add case\" in \"Log a new case\"",
+        "target": {
+          "role": "button",
+          "name": "Add case",
+          "within": "Log a new case"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "print-annual-logbook.e2e.ts::print-annual-logbook",
+      "targetId": "web",
+      "instructionDigest": "994309e86791fc44fa97b6d64475d153c4c4ff1e49150c3306b5dd048b9a3cbf",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened the Log case dialog, entered MRN 4471, Diagnosis \"Acute appendicitis\", Procedure \"Appendicectomy\", and pressed Add case. The logbook now lists 1 case: row 001, 01/12/2026, MRN 4471, Acute appendicitis, Appendicectomy.",
+    "startPath": "/",
+    "endPath": "/logbook",
+    "endAnchors": [
+      {
+        "text": "Operative Record"
+      },
+      {
+        "role": "heading",
+        "name": "Case Logbook"
+      },
+      {
+        "text": "Log, edit and review every operative case with the AAU ten-column schema."
+      },
+      {
+        "role": "link",
+        "name": "Print logbook"
+      },
+      {
+        "role": "button",
+        "name": "Customize columns"
+      },
+      {
+        "role": "button",
+        "name": "Log case"
+      },
+      {
+        "text": "Rotation hospital"
+      },
+      {
+        "text": "All rotations"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Command Center"
+      },
+      {
+        "role": "heading",
+        "name": "Welcome back, Rivera"
+      },
+      {
+        "text": "Your surgical record for the April 2025 / March 2026 academic year."
+      },
+      {
+        "text": "Total Cases"
+      },
+      {
+        "text": "Logged this academic year"
+      },
+      {
+        "text": "Primary Surgeon"
+      },
+      {
+        "text": "0% of all cases"
+      },
+      {
+        "text": "First Assistant"
+      }
+    ],
+    "endWaitMs": 11243,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "print-hospital-and-month-scope",
+    "kind": "interactive",
+    "goal": "Switch the print and export screen between single-hospital and specific-month scopes and see the preview follow the chosen scope",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the Print view",
+      "Choose the single hospital scope",
+      "Choose the specific month scope"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Log New Case"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Print"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "SURGERY LOGBOOK"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "SURGERY LOGBOOK"
+      }
+    ]
+  }
+}

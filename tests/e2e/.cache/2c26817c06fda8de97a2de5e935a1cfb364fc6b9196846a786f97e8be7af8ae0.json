@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T16:52:02.718Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Print Hospital Logbook\"",
+        "target": {
+          "role": "link",
+          "name": "Print Hospital Logbook"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "print-annual-logbook.e2e.ts::print-annual-logbook",
+      "targetId": "web",
+      "instructionDigest": "2a7a4506f98db55b94ecc41fc9029ecce3ee8d34ff3de2491b3938d0b5c10654",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped \"Print Hospital Logbook\" in the header; the Print & Export Logbook page (/print) opened with scope options (Single hospital, Specific month, Full annual logbook), a pearls toggle, and a preview panel showing \"Nothing to print yet\".",
+    "startPath": "/profile",
+    "endPath": "/print",
+    "endAnchors": [
+      {
+        "text": "Export"
+      },
+      {
+        "role": "heading",
+        "name": "Print & Export Logbook"
+      },
+      {
+        "text": "Generate a crisp black-and-white A4 logbook for a single hospital, a specific month, or the full academic year."
+      },
+      {
+        "role": "button",
+        "name": "Print / Save as PDF"
+      },
+      {
+        "text": "What to print"
+      },
+      {
+        "text": "Single hospital"
+      },
+      {
+        "text": "One rotation's consolidation sheet and monthly case pages."
+      },
+      {
+        "text": "Specific month"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Settings"
+      },
+      {
+        "role": "heading",
+        "name": "Profile & Institution"
+      },
+      {
+        "text": "Your identity, university and rotation hospitals. The Addis Ababa University template is pre-filled — replace any field with your own institution's details."
+      },
+      {
+        "text": "Resident identity"
+      },
+      {
+        "text": "Appears on every printed logbook page."
+      },
+      {
+        "text": "Resident name"
+      },
+      {
+        "role": "textbox",
+        "name": "Resident name",
+        "placeholder": "Dr. Abebe Bekele",
+        "value": "Dr. Test Resident"
+      },
+      {
+        "text": "Resident ID no."
+      }
+    ],
+    "endWaitMs": 10816,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

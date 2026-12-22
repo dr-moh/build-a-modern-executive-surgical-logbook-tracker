@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "print-preview",
+    "kind": "interactive",
+    "goal": "The print preview renders the institutional header from the active profile",
+    "requirementIndexes": [
+      12,
+      13,
+      14
+    ],
+    "acceptanceCriteriaIndexes": [
+      7
+    ],
+    "steps": [
+      "Sign in",
+      "Open the Print page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Print"
+      }
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/assets/fonts/SpaceGrotesk.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/JetBrainsMono.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --font-display: "Space Grotesk";
+    --font-body: "DM Sans";
+    --font-mono: "JetBrains Mono";
+    --radius: 0.625rem;
+
+    /* Light mode — warm alabaster instrument tray (#F8FAFC) with ink type */
+    --background: 0.981 0.003 247;
+    --foreground: 0.235 0.018 258;
+    --card: 1.0 0 0;
+    --card-foreground: 0.235 0.018 258;
+    --popover: 1.0 0 0;
+    --popover-foreground: 0.235 0.018 258;
+
+    /* Antique gold — the crest accent, deepened for light-mode AA */
+    --primary: 0.665 0.108 82;
+    --primary-foreground: 0.99 0.004 82;
+
+    --secondary: 0.955 0.005 247;
+    --secondary-foreground: 0.3 0.018 258;
+    --muted: 0.955 0.005 247;
+    --muted-foreground: 0.505 0.016 258;
+
+    /* Deep crimson — emergency field */
+    --accent: 0.405 0.155 15;
+    --accent-foreground: 0.98 0.006 15;
+
+    --destructive: 0.44 0.165 15;
+    --destructive-foreground: 0.985 0.004 15;
+
+    --success: 0.545 0.128 162;
+    --success-foreground: 0.985 0.004 162;
+    --warning: 0.7 0.135 78;
+    --warning-foreground: 0.2 0.03 78;
+
+    --border: 0.918 0.007 247;
+    --input: 0.918 0.007 247;
+    --ring: 0.665 0.108 82;
+
+    --chart-1: 0.665 0.108 82;
+    --chart-2: 0.545 0.128 162;
+    --chart-3: 0.44 0.165 15;
+    --chart-4: 0.5 0.075 240;
+    --chart-5: 0.6 0.06 200;
+
+    --sidebar: 0.992 0.002 247;
+    --sidebar-foreground: 0.235 0.018 258;
+    --sidebar-primary: 0.665 0.108 82;
+    --sidebar-primary-foreground: 0.99 0.004 82;
+    --sidebar-accent: 0.955 0.005 247;
+    --sidebar-accent-foreground: 0.3 0.018 258;
+    --sidebar-border: 0.918 0.007 247;
+    --sidebar-ring: 0.665 0.108 82;
+
+    /* Crest watermark opacity — light */
+    --watermark-opacity: 0.12;
+  }
+
+  .dark {
+    /* Dark mode — surgical command center, obsidian #090D16 with gold, emerald, crimson */
+    --background: 0.155 0.018 258;
+    --foreground: 0.945 0.006 250;
+    --card: 0.195 0.02 258;
+    --card-foreground: 0.945 0.006 250;
+    --popover: 0.225 0.022 258;
+    --popover-foreground: 0.945 0.006 250;
+
+    --primary: 0.762 0.108 82;
+    --primary-foreground: 0.155 0.018 82;
+
+    --secondary: 0.25 0.022 258;
+    --secondary-foreground: 0.88 0.008 250;
+    --muted: 0.25 0.022 258;
+    --muted-foreground: 0.645 0.014 250;
+
+    --accent: 0.762 0.108 82;
+    --accent-foreground: 0.155 0.018 82;
+
+    --destructive: 0.42 0.155 15;
+    --destructive-foreground: 0.96 0.008 15;
+
+    --success: 0.735 0.145 162;
+    --success-foreground: 0.155 0.018 162;
+    --warning: 0.79 0.135 80;
+    --warning-foreground: 0.155 0.018 80;
+
+    --border: 0.278 0.02 258;
+    --input: 0.278 0.02 258;
+    --ring: 0.762 0.108 82;
+
+    --chart-1: 0.762 0.108 82;
+    --chart-2: 0.735 0.145 162;
+    --chart-3: 0.52 0.16 15;
+    --chart-4: 0.66 0.075 240;
+    --chart-5: 0.7 0.06 200;
+
+    --sidebar: 0.178 0.019 258;
+    --sidebar-foreground: 0.92 0.006 250;
+    --sidebar-primary: 0.762 0.108 82;
+    --sidebar-primary-foreground: 0.155 0.018 82;
+    --sidebar-accent: 0.25 0.022 258;
+    --sidebar-accent-foreground: 0.88 0.008 250;
+    --sidebar-border: 0.278 0.02 258;
+    --sidebar-ring: 0.762 0.108 82;
+
+    /* Crest watermark opacity — dark */
+    --watermark-opacity: 0.14;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  .font-display {
+    font-feature-settings: "ss01";
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke, outline-color, opacity, box-shadow,
+      transform, filter, backdrop-filter;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Tabular numerals for dates, MRNs, case counts */
+  .nums-tabular {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+  }
+
+  /* Printed logbook pages — always crisp black-on-white regardless of theme */
+  .print-page {
+    background: #ffffff;
+    color: #000000;
+    font-variant-numeric: tabular-nums;
+  }
+  .print-page * {
+    border-color: #000000;
+  }
+
+  /* Gold hairline top accent for command-center panels */
+  .gold-rule {
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      oklch(var(--primary) / 0.6),
+      transparent
+    );
+    height: 1px;
+  }
+
+  /* Uppercase micro-label for metadata headers — 10-11px, wide tracking */
+  .micro-label {
+    font-size: 0.6875rem;
+    line-height: 1;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: oklch(var(--muted-foreground));
+  }
+
+  /* Centered fixed crest watermark behind landing + workspace, hidden in print */
+  .crest-watermark {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    opacity: var(--watermark-opacity);
+    -webkit-mask-image: radial-gradient(
+      ellipse 55% 55% at 50% 45%,
+      #000 35%,
+      transparent 78%
+    );
+    mask-image: radial-gradient(
+      ellipse 55% 55% at 50% 45%,
+      #000 35%,
+      transparent 78%
+    );
+  }
+  .crest-watermark img {
+    width: 400px;
+    max-width: 62vw;
+    height: auto;
+    user-select: none;
+  }
+
+  @media print {
+    .crest-watermark {
+      display: none !important;
+    }
+  }
+}

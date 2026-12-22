@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T16:52:02.717Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Case Logbook\"",
+        "target": {
+          "role": "link",
+          "name": "Case Logbook"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap link \"Print logbook\"",
+        "target": {
+          "role": "link",
+          "name": "Print logbook"
+        }
+      },
+      {
+        "name": "back",
+        "summary": "navigate back"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Open profile menu\"",
+        "target": {
+          "role": "button",
+          "name": "Open profile menu"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap menuitem \"Profile & Institution\"",
+        "target": {
+          "role": "menuitem",
+          "name": "Profile & Institution"
+        }
+      },
+      {
+        "name": "tool",
+        "summary": "tool type (run-time value)",
+        "derived": "whole-node"
+      },
+      {
+        "name": "press",
+        "summary": "press \"Enter\" on textbox \"Resident name\"",
+        "target": {
+          "role": "textbox",
+          "name": "Resident name",
+          "placeholder": "Dr. Abebe Bekele"
+        },
+        "key": "Enter"
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "print-annual-logbook.e2e.ts::print-annual-logbook",
+      "targetId": "web",
+      "instructionDigest": "f7f4887b9f73d61980092d202dff6c06175fdea7c97023832026f25a17b38cd5",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Entered the resident name \"Dr. Test Resident\" in the Profile & Institution \"Resident name\" field and pressed Enter; the profile saved (\"Profile saved to your record.\", button now \"Saved\").",
+    "startPath": "/",
+    "endPath": "/profile",
+    "endAnchors": [
+      {
+        "text": "Settings"
+      },
+      {
+        "role": "heading",
+        "name": "Profile & Institution"
+      },
+      {
+        "text": "Your identity, university and rotation hospitals. The Addis Ababa University template is pre-filled — replace any field with your own institution's details."
+      },
+      {
+        "text": "Resident identity"
+      },
+      {
+        "text": "Appears on every printed logbook page."
+      },
+      {
+        "text": "Resident name"
+      },
+      {
+        "role": "textbox",
+        "name": "Resident name",
+        "placeholder": "Dr. Abebe Bekele",
+        "value": "Dr. Test Resident"
+      },
+      {
+        "text": "Resident ID no."
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Command Center"
+      },
+      {
+        "role": "heading",
+        "name": "Welcome back, Dr. Test Resident"
+      },
+      {
+        "text": "Your surgical record for the April 2025 / March 2026 academic year."
+      },
+      {
+        "text": "Total Cases"
+      },
+      {
+        "text": "Logged this academic year"
+      },
+      {
+        "text": "Primary Surgeon"
+      },
+      {
+        "text": "0% of all cases"
+      },
+      {
+        "text": "First Assistant"
+      }
+    ],
+    "endWaitMs": 11235,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

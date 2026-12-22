@@ -1,0 +1,22 @@
+{
+  "overview": "A bespoke surgical operative logbook for trainees worldwide, with multi-institution profiles, consolidation sheets and print-ready logbooks.",
+  "features": [
+    "Clinical command bar showing the active institution, academic period and quick actions",
+    "Monospace tabular data and a hairline obsidian/alabaster surface system with gold, emerald and crimson accents",
+    "12-column Bento dashboard with full hospital labels and glass tooltips",
+    "Faded crest watermark on the landing screen and workspace, hidden on print",
+    "Global multi-university setup with institutional presets",
+    "Customizable involvement role coding and printed role legend",
+    "Multi-institution profiles with one free profile and Pro upgrades for more",
+    "Case logging, bulk import, consolidation sheets and print-ready logbooks"
+  ],
+  "category": "medical-logbook",
+  "tags": [
+    "surgery",
+    "logbook",
+    "medical",
+    "productivity",
+    "print"
+  ],
+  "last_updated": "2026-12-01T17:33:04.698Z"
+}

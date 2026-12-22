@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "print-annual-logbook",
+    "kind": "interactive",
+    "goal": "Open the print and export screen and choose the full annual logbook scope",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Enter the resident name and press Enter my logbook",
+      "Open the Print & Export page",
+      "Choose the Full Academic Year scope"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Print & Export Logbook"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Full annual logbook"
+      }
+    ]
+  }
+}

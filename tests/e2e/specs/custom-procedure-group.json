@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "custom-procedure-group",
+    "kind": "interactive",
+    "goal": "Log a case under a newly created custom procedure group and see it on the consolidation sheet",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Enter the resident name and press Enter my logbook",
+      "Open the Logbook page",
+      "Press Log case",
+      "Create a custom procedure group named TIP Repair and save the case",
+      "Open the Consolidation page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Case Logbook"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Log New Case"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Case Logbook"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "TIP Repair"
+      }
+    ]
+  }
+}

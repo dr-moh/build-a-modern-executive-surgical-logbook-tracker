@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T15:18:36.797Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Specific month Every hospital's case lo…\" in \"What to print\"",
+        "target": {
+          "role": "button",
+          "name": "Specific month Every hospital's case log for one calendar month.",
+          "within": "What to print"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "print-hospital-and-month-scope.e2e.ts::print-hospital-and-month-scope",
+      "targetId": "web",
+      "instructionDigest": "dfc59130647d3f023cdab3e2198855de388e90a5f8b4590ccf9d1711e63120b9",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Selected the \"Specific month\" scope on /print; it is now pressed, a \"Month\" combobox appeared showing \"December 2026\", and the preview shows the December 2026 case log page (1 case).",
+    "startPath": "/print",
+    "endPath": "/print",
+    "endAnchors": [
+      {
+        "text": "Month"
+      },
+      {
+        "text": "December 2026"
+      },
+      {
+        "text": "Month of December 2026"
+      },
+      {
+        "role": "button",
+        "name": "Single hospital One rotation's consolidation sheet and monthly case pages."
+      },
+      {
+        "role": "button",
+        "name": "Specific month Every hospital's case log for one calendar month.",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "combobox",
+        "name": "Month"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Hospital / Rotation"
+      },
+      {
+        "text": "TASH - GI & Endocrine · General Surgery"
+      },
+      {
+        "role": "heading",
+        "name": "TASH - GI & ENDOCRINE LOGBOOK — OPERATION CONSOLIDATION SHEET"
+      },
+      {
+        "text": "Dates From:"
+      },
+      {
+        "text": "01/12/2026"
+      },
+      {
+        "text": "To:"
+      },
+      {
+        "role": "columnheader",
+        "name": "Operation"
+      },
+      {
+        "role": "columnheader",
+        "name": "Total"
+      }
+    ],
+    "endWaitMs": 10785,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

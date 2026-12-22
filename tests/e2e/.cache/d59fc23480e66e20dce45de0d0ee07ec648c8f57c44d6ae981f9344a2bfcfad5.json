@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T18:09:09.669Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Print Logbook\" in \"Institution\"",
+        "target": {
+          "role": "link",
+          "name": "Print Logbook",
+          "within": "Institution"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "print-preview.e2e.ts::print-preview",
+      "targetId": "web",
+      "instructionDigest": "a2b72ef2b44c6e0172cee1c23dbc358fe3c1bec81b79d8fee4dc145a3a79a93c",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped \"Print Logbook\" in the command bar; the app navigated to /print showing the \"Print & Export Logbook\" page with print options (Single hospital / Specific month / Full annual logbook), a Print / Save as PDF button, and an A4 preview.",
+    "startPath": "/",
+    "endPath": "/print",
+    "endAnchors": [
+      {
+        "text": "Export"
+      },
+      {
+        "role": "heading",
+        "name": "Print & Export Logbook"
+      },
+      {
+        "text": "Generate a crisp black-and-white A4 logbook for a single hospital, a specific month, or the full academic year."
+      },
+      {
+        "role": "button",
+        "name": "Print / Save as PDF"
+      },
+      {
+        "text": "What to print"
+      },
+      {
+        "text": "Single hospital"
+      },
+      {
+        "text": "One rotation's consolidation sheet and monthly case pages."
+      },
+      {
+        "text": "Specific month"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Operative Overview"
+      },
+      {
+        "text": "General Surgery · PGY-2"
+      },
+      {
+        "text": "Total Cases"
+      },
+      {
+        "text": "Logged this academic year"
+      },
+      {
+        "text": "Primary Surgeon"
+      },
+      {
+        "text": "0% of all cases"
+      },
+      {
+        "text": "First Assistant"
+      },
+      {
+        "text": "100% of all cases"
+      }
+    ],
+    "endWaitMs": 11209,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

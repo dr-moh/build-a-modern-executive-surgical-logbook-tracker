@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "onboard-and-log-case",
+    "kind": "interactive",
+    "goal": "A first-time trainee completes setup with an institutional preset, lands in the workspace and logs a case that survives a reload",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      11
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      8
+    ],
+    "steps": [
+      "Sign in",
+      "Press the Addis Ababa University (AAU / TASH) preset and press Enter my logbook",
+      "Open the Case Logbook",
+      "Add a case with the procedure name Laparoscopic Cholecystectomy and press Add case",
+      "Reload the page",
+      "Open the Case Logbook"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Set up your logbook"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Case Logbook"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Dashboard"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Laparoscopic Cholecystectomy"
+      }
+    ]
+  }
+}

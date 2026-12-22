@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T14:08:10.500Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Log case\"",
+        "target": {
+          "role": "button",
+          "name": "Log case"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"123456\" into textbox \"MRN\" in \"Log a new case\"",
+        "target": {
+          "role": "textbox",
+          "name": "MRN",
+          "placeholder": "e.g. 1029384",
+          "within": "Log a new case"
+        },
+        "value": "123456"
+      },
+      {
+        "name": "type",
+        "summary": "type \"10mo\" into textbox \"Age\" in \"Log a new case\"",
+        "target": {
+          "role": "textbox",
+          "name": "Age",
+          "placeholder": "e.g. 34y 6m 12d",
+          "within": "Log a new case"
+        },
+        "value": "10mo"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Male\" in \"Log a new case\"",
+        "target": {
+          "role": "button",
+          "name": "Male",
+          "within": "Log a new case"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"Acute appendicitis\" into textbox \"Diagnosis\" in \"Log a new case\"",
+        "target": {
+          "role": "textbox",
+          "name": "Diagnosis",
+          "placeholder": "e.g. Acute appendicitis",
+          "within": "Log a new case"
+        },
+        "value": "Acute appendicitis"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Appendectomy\" into textbox \"Procedure\" in \"Log a new case\"",
+        "target": {
+          "role": "textbox",
+          "name": "Procedure",
+          "placeholder": "e.g. Laparoscopic appendicectomy",
+          "within": "Log a new case"
+        },
+        "value": "Appendectomy"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"1 Surgeon\" in \"Log a new case\"",
+        "target": {
+          "role": "button",
+          "name": "1 Surgeon",
+          "within": "Log a new case"
+        }
+      },
+      {
+        "name": "check",
+        "summary": "check switch \"Emergency case\" in \"Log a new case\"",
+        "target": {
+          "role": "switch",
+          "name": "Emergency case",
+          "within": "Log a new case"
+        },
+        "checked": true
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Stable\" in \"Log a new case\"",
+        "target": {
+          "role": "button",
+          "name": "Stable",
+          "within": "Log a new case"
+        }
+      },
+      {
+        "name": "scroll",
+        "summary": "scroll up on dialog \"Log a new case\"",
+        "direction": "up",
+        "target": {
+          "role": "dialog",
+          "name": "Log a new case"
+        },
+        "spans": 0.3787
+      },
+      {
+        "name": "tap",
+        "summary": "tap textbox \"Date\" in \"Log a new case\"",
+        "target": {
+          "role": "textbox",
+          "name": "Date",
+          "within": "Log a new case"
+        }
+      },
+      {
+        "name": "tool",
+        "summary": "tool type (run-time value)",
+        "derived": "date"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Add case\" in \"Log a new case\"",
+        "target": {
+          "role": "button",
+          "name": "Add case",
+          "within": "Log a new case"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "onboard-and-log-case.e2e.ts::onboard-and-log-case",
+      "targetId": "web",
+      "instructionDigest": "b2bfae47aa940d3b851fd17a67da384f3930713e66aa77b521a5032890cd18a9",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Completed the case form (date set to 2026-12-03 via the date input, MRN 123456, age 10mo, Male, Acute appendicitis, Appendectomy, procedure group Appendectomy, 1 Surgeon, Emergency on, Stable) and pressed \"Add case\". The logbook now lists 1 case: 001, 03/12/2026, 123456, 10mo, M, Acute appendicitis…",
+    "startPath": "/logbook",
+    "endPath": "/logbook",
+    "endAnchors": [
+      {
+        "text": "1 case"
+      },
+      {
+        "role": "columnheader",
+        "name": "No."
+      },
+      {
+        "role": "columnheader",
+        "name": "Date"
+      },
+      {
+        "role": "columnheader",
+        "name": "MRN"
+      },
+      {
+        "role": "columnheader",
+        "name": "Age"
+      },
+      {
+        "role": "columnheader",
+        "name": "Sex"
+      },
+      {
+        "role": "columnheader",
+        "name": "Diagnosis"
+      },
+      {
+        "role": "columnheader",
+        "name": "Procedure"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "0 cases"
+      },
+      {
+        "text": "No cases logged yet"
+      },
+      {
+        "text": "Start your operative record by logging your first case."
+      },
+      {
+        "role": "button",
+        "name": "Log your first case"
+      }
+    ],
+    "endWaitMs": 11573,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

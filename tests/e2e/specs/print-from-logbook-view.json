@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "print-from-logbook-view",
+    "kind": "interactive",
+    "goal": "Reach the print and export screen from the logbook view and confirm the preview renders there",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the Case Logbook",
+      "Press Print logbook"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Log New Case"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Case Logbook"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "SURGERY LOGBOOK"
+      }
+    ]
+  }
+}

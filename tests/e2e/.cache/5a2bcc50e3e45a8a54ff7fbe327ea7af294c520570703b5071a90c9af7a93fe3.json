@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-01T16:59:22.208Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Cancel\" in \"Bulk import cases\"",
+        "target": {
+          "role": "button",
+          "name": "Cancel",
+          "within": "Bulk import cases"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "bulk-import-paste.e2e.ts::bulk-import-paste",
+      "targetId": "web",
+      "instructionDigest": "320770c96c7c51742c0bc3e90d34933d50d279098f584de8af4a5bdc604e76f0",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Closed the leftover \"Bulk import cases\" dialog with Cancel; the app is now on the Logbook page (/logbook) showing the \"Case Logbook\" heading, rotation/month filters, and a table with 1 case. The \"Bulk import\" button is visible and was not pressed.",
+    "startPath": "/logbook",
+    "endPath": "/logbook",
+    "endAnchors": [
+      {
+        "role": "image",
+        "name": "Surgical Insights Hub crest"
+      },
+      {
+        "text": "Surgical Insights Hub"
+      },
+      {
+        "text": "Dissect. Learn. Dominate."
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Case Logbook"
+      },
+      {
+        "text": "Consolidation Sheets"
+      },
+      {
+        "text": "Attachments & Courses"
+      },
+      {
+        "role": "link",
+        "name": "Print Hospital Logbook"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Bulk import cases"
+      },
+      {
+        "text": "Paste rows copied from Word, Excel, CSV or a PDF table, review the preview, then import them all into one rotation."
+      },
+      {
+        "text": "Hospital / Rotation"
+      },
+      {
+        "text": "TASH - GI & Endocrine · General Surgery"
+      },
+      {
+        "text": "Import summary"
+      },
+      {
+        "text": "TASH - GI & Endocrine"
+      },
+      {
+        "text": "0 rows ready"
+      },
+      {
+        "text": "Paste rows"
+      }
+    ],
+    "endWaitMs": 11034,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
